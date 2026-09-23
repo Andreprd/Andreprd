@@ -8,7 +8,7 @@
 
 ## 👨‍💻 Sobre mim
 - 🎓 Graduado em Análise e Desenvolvimento de Sistemas  
-- 🚀 Atuando como Arquiteto de Cloud - Cloud3  
+- 🚀 Atuando como Analista de Cloud - Cloud3  
 
 ---
 
