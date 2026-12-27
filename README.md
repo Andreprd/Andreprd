@@ -1,13 +1,14 @@
-<img src="./assets/welcome.svg" width="100%" alt="Welcome" />
+<img src="./assets/wave-top.svg" width="100%" alt="" />
 
-## 🛠️ Tecnologias
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,jenkins,kubernetes,docker,terraform,rabbitmq,grafana,prometheus,mongodb,postgres,nginx,github" />
-</div>
+<img src="./assets/welcome-slim.svg" width="100%" alt="Welcome" />
 
-<p align="center">
-AWS • Google Cloud • Azure • Jenkins • Kubernetes • Docker • Terraform • RabbitMQ • Datadog • Grafana • Prometheus • SQL Server • MongoDB • PostgreSQL • Nginx • GitHub • Bitbucket • Jira
-</p>
+<img src="./assets/terminal.svg" width="100%" alt="Terminal: cloud, devops, observability, databases, infra, tools, studying" />
+
+### Main skills
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,kubernetes,docker,terraform,jenkins,rabbitmq,grafana,prometheus,mongodb,postgres,nginx,github" alt="AWS, Google Cloud, Azure, Kubernetes, Docker, Terraform, Jenkins, RabbitMQ, Grafana, Prometheus, MongoDB, PostgreSQL, Nginx, GitHub" />
+
+### Studying
+<img src="https://skillicons.dev/icons?i=ts,java,html,css" alt="TypeScript, Java, HTML, CSS" />
 
 ---
 
@@ -27,3 +28,5 @@ AWS • Google Cloud • Azure • Jenkins • Kubernetes • Docker • Terrafo
 ---
 
 [![](https://visitcount.itsvg.in/api?id=Andreprd&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<img src="./assets/wave-bottom.svg" width="100%" alt="" />
