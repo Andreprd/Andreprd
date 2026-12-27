@@ -1,4 +1,4 @@
-<img src="./assets/welcome-banner.svg" width="100%" alt="Welcome to my profile" />
+<img src="./assets/welcome.svg" width="100%" alt="Welcome" />
 
 ## 🛠️ Tecnologias
 <div align="center">
