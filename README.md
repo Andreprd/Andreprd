@@ -1,6 +1,6 @@
 <img src="./assets/wave-top.svg" width="100%" alt="" />
 
-<img src="./assets/welcome-slim.svg" width="100%" alt="Welcome" />
+<img src="./assets/hello.svg" width="100%" alt="Hello, it’s André Moraes. Analista de Cloud" />
 
 <img src="./assets/terminal.svg" width="100%" alt="Terminal: cloud, devops, observability, databases, infra, tools, studying" />
 
