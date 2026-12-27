@@ -6,10 +6,10 @@
 @media (prefers-reduced-motion:reduce){.beam{animation:none;transform:translateX(330px)}}
 </style>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1226"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
-<linearGradient id="ink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7f95bd"/><stop offset="1" stop-color="#4c628c"/></linearGradient>
-<linearGradient id="light"><stop offset="0" stop-color="#8fc2ff" stop-opacity="0"/><stop offset=".3" stop-color="#8fc2ff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff"/><stop offset=".7" stop-color="#8fc2ff" stop-opacity=".55"/><stop offset="1" stop-color="#8fc2ff" stop-opacity="0"/></linearGradient>
-<linearGradient id="air"><stop offset="0" stop-color="#6fa8ff" stop-opacity="0"/><stop offset=".5" stop-color="#9cc8ff" stop-opacity=".13"/><stop offset="1" stop-color="#6fa8ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232f3e"/><stop offset="1" stop-color="#131a24"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffa31a"/><stop offset="1" stop-color="#e07b00"/></linearGradient>
+<linearGradient id="light"><stop offset="0" stop-color="#ffd999" stop-opacity="0"/><stop offset=".3" stop-color="#ffd999" stop-opacity=".55"/><stop offset=".5" stop-color="#fff"/><stop offset=".7" stop-color="#ffd999" stop-opacity=".55"/><stop offset="1" stop-color="#ffd999" stop-opacity="0"/></linearGradient>
+<linearGradient id="air"><stop offset="0" stop-color="#cfe0f5" stop-opacity="0"/><stop offset=".5" stop-color="#cfe0f5" stop-opacity=".1"/><stop offset="1" stop-color="#cfe0f5" stop-opacity="0"/></linearGradient>
 <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r=".9" fill="#fff"/></pattern>
 <clipPath id="card"><rect x=".5" y=".5" width="845" height="189" rx="10"/></clipPath>
 <mask id="grid"><rect width="846" height="190" fill="url(#dots)"/></mask>
@@ -19,12 +19,12 @@
 </defs>
 <g clip-path="url(#card)">
 <rect width="846" height="190" fill="url(#bg)"/>
-<rect width="846" height="190" fill="#6f8fc9" opacity=".16" mask="url(#grid)"/>
+<rect width="846" height="190" fill="#ffb84d" opacity=".16" mask="url(#grid)"/>
 <g class="beam"><rect x="30" y="-10" width="240" height="210" transform="translate(35 0) skewX(-20)" fill="url(#air)"/></g>
 <g mask="url(#grid)"><g class="beam"><rect x="10" y="-10" width="280" height="210" transform="translate(35 0) skewX(-20)" fill="url(#light)"/></g></g>
 <g filter="url(#glow)" opacity=".75"><g clip-path="url(#letters)"><g class="beam"><rect x="30" y="-10" width="240" height="210" transform="translate(35 0) skewX(-20)" fill="url(#light)"/></g></g></g>
 <use href="#t" fill="url(#ink)"/>
 <g clip-path="url(#letters)"><g class="beam"><rect x="30" y="-10" width="240" height="210" transform="translate(35 0) skewX(-20)" fill="url(#light)"/></g></g>
 </g>
-<rect x=".5" y=".5" width="845" height="189" rx="10" fill="none" stroke="#2b3850"/>
+<rect x=".5" y=".5" width="845" height="189" rx="10" fill="none" stroke="#3b4a5e"/>
 </svg>
