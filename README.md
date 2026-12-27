@@ -1,4 +1,4 @@
-# 👋 Welcome
+<img src="./assets/welcome-banner.svg" width="100%" alt="Welcome to my profile" />
 
 ## 🛠️ Tecnologias
 <div align="center">
