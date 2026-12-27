@@ -1,23 +1,3 @@
-## 👨‍💻 Sobre mim
-- 🎓 Graduado em Análise e Desenvolvimento de Sistemas  
-- 🚀 Atuando como Analista de Cloud - Cloud3  
-
----
-
-## 🔗 Conecte-se comigo
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andmoraess1/)
-
-✉️ *andre.moraes@cloud3.io*
----
-
-## Atualmente:
-- Atuando com Nuvem, Infraestrutura e DevOps  
-- Solucionando problemas de empresas  
-- Entregando Qualidade e Eficiência  
-- Aprendizado contínuo  
-
----
-
 ## 🛠️ Tecnologias
 <div align="center">
   <img src="https://skillicons.dev/icons?i=aws,gcp,azure,jenkins,kubernetes,docker,terraform,rabbitmq,grafana,prometheus,mongodb,postgres,nginx,github" />
