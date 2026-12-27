@@ -1,3 +1,13 @@
+## 📦 Repositórios populares
+<table width="100%">
+  <tr>
+    <td width="50%"><a href="https://github.com/Andreprd/Andreprd"><b>Andreprd</b></a><br/><sub>README do perfil</sub></td>
+    <td width="50%"><a href="https://github.com/Andreprd/niiimbo-aws-exam-prep"><b>niiimbo-aws-exam-prep</b></a><br/><sub>🟠 HTML</sub></td>
+  </tr>
+</table>
+
+---
+
 ## 🛠️ Tecnologias
 <div align="center">
   <img src="https://skillicons.dev/icons?i=aws,gcp,azure,jenkins,kubernetes,docker,terraform,rabbitmq,grafana,prometheus,mongodb,postgres,nginx,github" />
