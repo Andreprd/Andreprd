@@ -1,12 +1,6 @@
-## 📦 Repositórios populares
-<table width="100%">
-  <tr>
-    <td width="50%"><a href="https://github.com/Andreprd/Andreprd"><b>Andreprd</b></a><br/><sub>README do perfil</sub></td>
-    <td width="50%"><a href="https://github.com/Andreprd/niiimbo-aws-exam-prep"><b>niiimbo-aws-exam-prep</b></a><br/><sub>🟠 HTML</sub></td>
-  </tr>
-</table>
+Popular repositories
 
----
+<a href="https://github.com/Andreprd/Andreprd"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/andreprd-dark.svg"><img src="./assets/andreprd-light.svg" width="50%" alt="Andreprd"></picture></a><a href="https://github.com/Andreprd/niiimbo-aws-exam-prep"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/niiimbo-aws-exam-prep-dark.svg"><img src="./assets/niiimbo-aws-exam-prep-light.svg" width="50%" alt="niiimbo-aws-exam-prep"></picture></a>
 
 ## 🛠️ Tecnologias
 <div align="center">
