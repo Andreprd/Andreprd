@@ -1,7 +1,5 @@
 # 👋 Welcome
 
----
-
 ## 🛠️ Tecnologias
 <div align="center">
   <img src="https://skillicons.dev/icons?i=aws,gcp,azure,jenkins,kubernetes,docker,terraform,rabbitmq,grafana,prometheus,mongodb,postgres,nginx,github" />
